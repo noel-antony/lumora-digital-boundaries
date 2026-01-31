@@ -1,0 +1,204 @@
+📘 DESIGN DOCUMENT
+Designing for Digital Boundaries
+Team Members
+
+Devadathan M R – UX Research & Product Design
+
+Noel – UI Design & Visual System
+
+Mathew – Interaction Design & Prototyping
+
+1. Introduction
+
+Digital communication has become constant, immediate, and expectation-driven. Notifications, messages, and online presence indicators create pressure to stay available at all times. This design project explores how digital experiences can help users set clear boundaries, communicate availability respectfully, and maintain healthier relationships with technology—without fully disconnecting.
+
+2. Problem Statement
+
+People feel socially and emotionally pressured to remain online and respond instantly due to nonstop notifications and perceived expectations. When users disconnect to rest or focus, they often experience guilt, anxiety, or fear of being misunderstood.
+
+Current solutions such as “Do Not Disturb” or “Offline” modes focus on silencing notifications but fail to:
+
+Communicate intent or context to others
+
+Normalize rest and unavailability
+
+Reduce the emotional burden of disconnecting
+
+As a result, users struggle to balance availability with well-being.
+
+3. Problem Analysis
+3.1 Key Issues Identified
+
+Notification overload leads to distraction and stress
+
+Lack of polite communication when unavailable
+
+Disconnection is perceived as rude or irresponsible
+
+Existing tools are system-centered, not human-centered
+
+3.2 Why Existing Solutions Fail
+
+Binary states (online/offline) are too rigid
+
+No explanation or expected reply time
+
+No social normalization of rest or focus
+
+Emphasis on muting rather than managing communication
+
+4. Design Goals
+
+The primary goal is to design a digital experience that enables users to:
+
+Set clear and respectful digital boundaries
+
+Communicate availability with empathy and clarity
+
+Reduce notification overload without cutting off connection
+
+Normalize rest, focus, and intentional unavailability
+
+Feel in control of their digital presence
+
+5. Target Users
+
+Students managing academic and social communication
+
+Professionals balancing work and personal life
+
+Creators and freelancers requiring deep focus
+
+General users experiencing notification fatigue
+
+6. Design Principles
+
+Human-Centered Communication
+Use friendly, natural language instead of system jargon.
+
+Respectful Availability
+Explain absence rather than enforcing silence.
+
+Guilt-Free Disconnection
+Normalize rest and focus as healthy behaviors.
+
+Minimal Cognitive Load
+Simple interactions with low effort.
+
+Transparency Over Control
+Inform others instead of blocking them.
+
+7. Proposed Solution Overview
+
+The solution introduces a digital availability system that allows users to clearly express their current state (available, focused, resting, or offline) along with contextual messages and expected response times.
+
+Instead of muting communication, the system manages it respectfully through:
+
+Availability statuses
+
+Smart notification filtering
+
+Polite auto-responses
+
+Social normalization cues
+
+8. Core Features & Functional Requirements
+8.1 Availability Status System
+
+Users can select a current availability state:
+
+Available
+
+Focus Mode
+
+Resting
+
+Offline (Healthy)
+
+Each status includes:
+
+Optional custom message
+
+Expected reply window
+
+Requirement:
+Status must be changeable in under 3 seconds.
+
+8.2 Smart Notification Handling
+
+Priority contacts can reach the user
+
+Non-urgent notifications are batched
+
+Polite auto-responses are sent automatically
+
+This reduces interruption while maintaining communication.
+
+8.3 Social Normalization Indicators
+
+The system subtly shows that others are also unavailable or resting, helping users feel less guilty.
+
+Example:
+
+“Others in your circle are currently focusing”
+
+8.4 Shareable Availability Card
+
+A compact visual card displaying:
+
+Current status
+
+Short message
+
+Time of availability
+
+This can be shared across communication platforms to clearly set expectations.
+
+9. User Flow (High-Level)
+
+User opens the application
+
+Selects availability status
+
+Sets optional message and time
+
+Notification behavior adapts
+
+Others receive contextual information
+
+User focuses or rests without pressure
+
+10. Scope & Constraints (Hackathon Context)
+Included in Scope
+
+UX flows and wireframes
+
+Visual UI design
+
+Interactive prototype
+
+Microcopy and interaction states
+
+Excluded from Scope
+
+Backend services
+
+Real-time notification APIs
+
+Cross-platform synchronization
+
+11. Expected Outcomes
+
+Reduced notification-related stress
+
+Improved focus and rest quality
+
+Clearer communication expectations
+
+Healthier digital habits
+
+12. Conclusion
+
+This design addresses the emotional and social challenges of constant digital availability. By replacing rigid “online/offline” states with respectful, contextual availability signals, the solution empowers users to reclaim control of their time while maintaining meaningful connections.
+
+The design emphasizes empathy, clarity, and balance—making rest and focus feel normal rather than negligent.
